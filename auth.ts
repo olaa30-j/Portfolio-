@@ -11,7 +11,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     async jwt({ token, user }) {
       if (user) {
         token.id = user.id
-        token.role = (user as { role?: string }).role ?? 'USER'
+        token.role = user.email === process.env.ADMIN_EMAIL ? 'ADMIN' : 'USER'
       }
       return token
     },

@@ -46,6 +46,9 @@ export default function UserMenu() {
     )
   }
 
+  // تحديد ما إذا كان المستخدم أدمن
+  const isAdmin = session.user?.role === 'ADMIN'
+
   return (
     <div ref={ref} style={{ position: 'relative' }}>
       <button
@@ -138,19 +141,22 @@ export default function UserMenu() {
             </p>
           </div>
 
-          <Link
-            href="/dashboard"
-            onClick={() => setOpen(false)}
-            style={{
-              display: 'block',
-              padding: '10px 14px',
-              fontSize: 13,
-              color: '#374151',
-              textDecoration: 'none',
-            }}
-          >
-            {t('dashboard')}
-          </Link>
+          {/* رابط لوحة التحكم يظهر فقط للأدمن */}
+          {isAdmin && (
+            <Link
+              href="/dashboard"
+              onClick={() => setOpen(false)}
+              style={{
+                display: 'block',
+                padding: '10px 14px',
+                fontSize: 13,
+                color: '#374151',
+                textDecoration: 'none',
+              }}
+            >
+              {t('dashboard')}
+            </Link>
+          )}
 
           <button
             onClick={() => {
