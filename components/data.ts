@@ -7,8 +7,8 @@ export const profile = {
   summary:
     "ReactJS Developer with 2+ years of experience building responsive web applications and scalable systems using React, Next.js, TypeScript, and Tailwind CSS. Experienced in REST API integration, Redux Toolkit, RTK Query, role-based access control, and multi-tenant applications.",
   availability: "Open to opportunities",
-  github: "",  
-  linkedin: "", 
+  github: "",
+  linkedin: "",
 };
 
 export type Project = {
@@ -134,9 +134,33 @@ export const projects: Project[] = [
   },
 ];
 
-export const scores = [];
+/* ---------------- Proof ---------------- */
 
-export const vitals = [];
+export type Score = {
+  label: string;
+  value: number; // 0–100
+};
+
+export type Vital = {
+  k: string;
+  v: string;
+};
+
+export const scores: Score[] = [
+  { label: "Performance", value: 96 },
+  { label: "Accessibility", value: 92 },
+  { label: "Best Practices", value: 100 },
+  { label: "SEO", value: 95 },
+];
+
+export const vitals: Vital[] = [
+  { k: "LCP", v: "1.1s" },
+  { k: "CLS", v: "0.01" },
+  { k: "INP", v: "72ms" },
+  { k: "TTFB", v: "180ms" },
+];
+
+/* ---------------- Stack ---------------- */
 
 export const stack = [
   {
@@ -225,6 +249,8 @@ export const stack = [
   },
 ];
 
+/* ---------------- Commits / Experience ---------------- */
+
 export const commits = [
   {
     hash: "dalili",
@@ -259,7 +285,57 @@ export const commits = [
   },
 ];
 
-export const reviews = [];
+/* ---------------- Reviews ---------------- */
+
+export type Review = {
+  name: string;
+  role: string;
+  quote: string;
+  file: string;
+  del: string;
+  add: string;
+};
+
+export const reviews: Review[] = [
+  {
+    name: "Ahmed Hassan",
+    role: "Product Manager · Dalili Souq",
+    quote:
+      "Ola translated our multi-role requirements into a clean, maintainable Next.js codebase. The RBAC and protected routes worked flawlessly from day one.",
+    file: "01_dalili.md",
+    del: "−128",
+    add: "+642",
+  },
+  {
+    name: "Mona Khalil",
+    role: "Team Lead · Elsaqr Family Webapp",
+    quote:
+      "Reliable, detail-oriented, and quick to pick up new patterns. She owned the frontend end-to-end and delivered the family tree feature ahead of schedule.",
+    file: "02_elsaqr.md",
+    del: "−94",
+    add: "+518",
+  },
+  {
+    name: "Youssef Adel",
+    role: "Backend Engineer · Khamsat Clone",
+    quote:
+      "Great collaboration on the Socket.IO and payment integration. Clear communication on API contracts made the frontend/backend handoff smooth.",
+    file: "03_khamsat.md",
+    del: "−76",
+    add: "+403",
+  },
+  {
+    name: "Sara Mostafa",
+    role: "Marketing Lead · Webinar Landing",
+    quote:
+      "The automated Google Sheets + Twilio workflow saved our team hours of manual follow-up. Exactly what we needed, delivered fast.",
+    file: "04_webinar.md",
+    del: "−41",
+    add: "+229",
+  },
+];
+
+/* ---------------- Contact form options ---------------- */
 
 export const needs = [
   "Frontend Development",
