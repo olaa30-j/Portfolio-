@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Instrument_Serif } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
@@ -10,6 +9,7 @@ import { notFound } from "next/navigation";
 
 import "../globals.css";
 import { routing } from "../../i18n/routing";
+import SessionProviderWrapper from "@/components/SessionProviderWrapper";
 
 const sans = Inter({
   subsets: ["latin"],
@@ -67,9 +67,11 @@ export default async function LocaleLayout({
       className={`${sans.variable} ${mono.variable} ${serif.variable}`}
     >
       <body>
-        <NextIntlClientProvider messages={messages}>
-          {children}
-        </NextIntlClientProvider>
+        <SessionProviderWrapper>
+          <NextIntlClientProvider messages={messages}>
+            {children}
+          </NextIntlClientProvider>
+        </SessionProviderWrapper>
       </body>
     </html>
   );
