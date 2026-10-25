@@ -2,8 +2,8 @@ import { config } from 'dotenv';
 import path from 'path';
 config({ path: path.join(__dirname, '.env.local') });
 
-import { definePrismaConfig } from 'prisma/config';
 import { defineConfig as ormConfig, prisma7Schema } from '@prisma/orm-postgres/config';
+import { PrismaNextConfig } from '@prisma/orm-framework/config/config-types';
 
 export default definePrismaConfig({
   orm: ormConfig({
@@ -14,3 +14,7 @@ export default definePrismaConfig({
     },
   }),
 });
+
+function definePrismaConfig(arg0: { orm: PrismaNextConfig<"sql", "postgres", unknown>; }) {
+  throw new Error('Function not implemented.');
+}
