@@ -1,7 +1,30 @@
 {
   "HomePage": {
-    "title": "أهلًا بك في موقعنا",
-    "description": "اكتشفي منتجاتنا",
+    "title": "مرحباً بك في موقعنا",
+    "description": "اكتشف منتجاتنا",
     "switchLanguage": "English"
+  },
+  "Nav": {
+    "work": "أعمالي",
+    "proof": "الإثبات",
+    "stack": "التقنيات",
+    "journey": "المسار",
+    "reviews": "التقييمات",
+    "startProject": "ابدأ مشروعاً",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "dashboard": "لوحة التحكم"
+  },
+  "Login": {
+    "title": "مرحباً بعودتك",
+    "subtitle": "سجّل دخولك للوصول إلى لوحة التحكم",
+    "googleButton": "المتابعة باستخدام Google",
+    "backHome": "← العودة إلى الرئيسية"
+  },
+  "Dashboard": {
+    "title": "لوحة التحكم",
+    "welcome": "أهلاً",
+    "role": "الدور",
+    "signOut": "تسجيل الخروج"
   }
 }

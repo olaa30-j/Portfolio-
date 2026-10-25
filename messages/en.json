@@ -3,5 +3,28 @@
     "title": "Welcome to our website",
     "description": "Discover our products",
     "switchLanguage": "العربية"
+  },
+  "Nav": {
+    "work": "Work",
+    "proof": "Proof",
+    "stack": "Stack",
+    "journey": "Journey",
+    "reviews": "Reviews",
+    "startProject": "Start a project",
+    "login": "Login",
+    "logout": "Logout",
+    "dashboard": "Dashboard"
+  },
+  "Login": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to access your dashboard",
+    "googleButton": "Continue with Google",
+    "backHome": "← Back to home"
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome",
+    "role": "Role",
+    "signOut": "Sign out"
   }
 }
