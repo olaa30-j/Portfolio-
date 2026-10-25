@@ -1,4 +1,3 @@
-
 export const profile = {
   name: "Ola Adel Elsayed Mohamed",
   role: "ReactJS & Next.js Developer",
@@ -8,8 +7,8 @@ export const profile = {
   summary:
     "ReactJS Developer with 2+ years of experience building responsive web applications and scalable systems using React, Next.js, TypeScript, and Tailwind CSS. Experienced in REST API integration, Redux Toolkit, RTK Query, role-based access control, and multi-tenant applications.",
   availability: "Open to opportunities",
-  github: "", // Add your GitHub URL
-  linkedin: "", // Add your LinkedIn URL
+  github: "",  
+  linkedin: "", 
 };
 
 export type Project = {
