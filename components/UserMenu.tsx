@@ -46,7 +46,6 @@ export default function UserMenu() {
     )
   }
 
-  // تحديد ما إذا كان المستخدم أدمن
   const isAdmin = session.user?.role === 'ADMIN'
 
   return (
